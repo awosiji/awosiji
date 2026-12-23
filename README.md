@@ -1,4 +1,4 @@
-I'm a 4th-year PhD candidate in Earth & Planetary Sciences at Stanford, advised by [Prof. Tapan Mukerji](https://profiles.stanford.edu/tapan-mukerji) and affiliated with [SCERF](https://scerf.stanford.edu/) and the [Stanford Geological Hydrogen Consortium](https://sgh.stanford.edu/). My work lives between deep learning, subsurface systems, and energy, bringing the deep learning and geoscience communities closer together.
+I'm a 4th-year PhD candidate in Earth & Planetary Sciences at Stanford, advised by [Prof. Tapan Mukerji](https://profiles.stanford.edu/tapan-mukerji) and a member of [SCERF](https://scerf.stanford.edu/) and the [Stanford Geological Hydrogen Consortium](https://sgh.stanford.edu/). My work lives between deep learning, subsurface systems, and energy, bringing the deep learning and geoscience communities closer together.
 
 ### Selected Work
 - **[CO₂ Storage Deep Learning Surrogates](https://victorawosiji.com/projects/co2-storage-surrogates)** ([code](https://github.com/mofopeajani/Surrogate-modeling-for-CO2-storage)): Comparing a 3D Residual U-Net and an encoder-only 3D patch Transformer trained on 1,000 GEOS multiphase flow simulations.
